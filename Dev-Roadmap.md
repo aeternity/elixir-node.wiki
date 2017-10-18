@@ -1,6 +1,6 @@
 - [ ] finish chainstate checks [#10](../issues/10)
-- [ ] remove transactions from pool on adding block
-- [ ] mining for number of cycles to allow fast suspending
+- [ ] remove transactions from pool on adding block [#59](../issues/59)
+- [ ] mining for number of cycles to allow fast suspending [#60](../issues/60)
 - [ ] write test-suites for basic blockchain [#57](../issues/57) [#58](../issues/58)
 ### release `0.1-basic-local-blockchain`
 
@@ -12,3 +12,5 @@
 - [ ] broadcast new transactions to all peers
 - [ ] provide `get_block_by_hash` endpoint
 - [ ] continue mining on newest block, if received
+- [ ] implement initial sync from latest block to genesis block
+### release `0.2-basic-synced-blockchain`

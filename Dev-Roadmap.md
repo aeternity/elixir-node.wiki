@@ -8,6 +8,7 @@
 - [ ] manually add peers [#53](../issues/53)
 - [ ] broadcast to all peers on valid new peer
 - [ ] provide `get_info` endpoint
+- [ ] periodic check for peers current block height
 - [ ] broadcast new block to all peers
 - [ ] broadcast new transactions to all peers
 - [ ] provide `get_block_by_hash` endpoint

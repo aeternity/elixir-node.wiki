@@ -11,7 +11,7 @@
 - [ ] broadcast to all peers on valid new peer
 - [ ] provide `get_info` endpoint [#69](../issues/69)
 - [ ] periodic check for peers current block height
-- [ ] broadcast new block to all peers
+- [ ] broadcast new block to all peers [#75](../issues/75)
 - [ ] broadcast new transactions to all peers [#68](../issues/68)
 - [ ] provide `get_block_by_hash` endpoint
 - [ ] continue mining on newest block, if received

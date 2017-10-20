@@ -13,7 +13,7 @@
 - [ ] periodic check for peers current block height
 - [ ] broadcast new block to all peers [#75](../issues/75)
 - [ ] broadcast new transactions to all peers [#68](../issues/68)
-- [ ] provide `get_block_by_hash` endpoint
+- [ ] provide `get_block_by_hash` endpoint [#76](../issues/76)
 - [ ] continue mining on newest block, if received
 - [ ] implement initial sync from latest block to genesis block
 ### release `0.2-synced-blockchain`

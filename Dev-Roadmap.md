@@ -7,10 +7,10 @@
 - [ ] sync ping-pong example [#41](../issues/41) [#52](../issues/52)
 - [ ] manually add peers [#53](../issues/53)
 - [ ] broadcast to all peers on valid new peer
-- [ ] provide `get_info` endpoint
+- [ ] provide `get_info` endpoint [#69](../issues/69)
 - [ ] periodic check for peers current block height
 - [ ] broadcast new block to all peers
-- [ ] broadcast new transactions to all peers
+- [ ] broadcast new transactions to all peers [#68](../issues/68)
 - [ ] provide `get_block_by_hash` endpoint
 - [ ] continue mining on newest block, if received
 - [ ] implement initial sync from latest block to genesis block

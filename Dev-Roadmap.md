@@ -10,7 +10,7 @@
 - [ ] manually add peers [#53](../issues/53)
 - [ ] broadcast to all peers on valid new peer
 - [ ] provide `get_info` endpoint [#69](../issues/69)
-- [ ] periodic check for peers current block height
+- [ ] periodic check for peers current block hash [#77](../issues/])
 - [ ] broadcast new block to all peers [#75](../issues/75)
 - [ ] broadcast new transactions to all peers [#68](../issues/68)
 - [ ] provide `get_block_by_hash` endpoint [#76](../issues/76)

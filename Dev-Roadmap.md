@@ -16,6 +16,8 @@
 - [ ] provide `get_block_by_hash` endpoint [#76](../issues/76)
 - [ ] continue mining on newest block, if received
 - [ ] implement initial sync from latest block to genesis block
+- [ ] ignore own peer in handling peers
+- [ ] implement nakamoto consensus, follow longest valid chain
 ### release `0.2-synced-blockchain`
 
 - [ ] define and implement persistent blocks

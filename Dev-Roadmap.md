@@ -8,7 +8,7 @@
 
 - [ ] sync ping-pong example [#41](../issues/41) [#52](../issues/52)
 - [ ] manually add peers [#53](../issues/53)
-- [ ] broadcast to all peers on valid new peer
+- [ ] provide get all peers endpoint [#78](../issues/78)
 - [ ] provide `get_info` endpoint [#69](../issues/69)
 - [ ] periodic check for peers current block hash [#77](../issues/])
 - [ ] broadcast new block to all peers [#75](../issues/75)

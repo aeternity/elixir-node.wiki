@@ -2,7 +2,8 @@
 - [ ] remove transactions from pool on adding block [#59](../issues/59)
 - [ ] mining for number of cycles to allow fast suspending [#60](../issues/60)
 - [ ] write test-suites for basic blockchain [#57](../issues/57) [#58](../issues/58)
-- [ ] increment transaction nonce for every outgoing transaction [#70](../issues/70)
+- [ ] increment transaction nonce for every outgoing transaction 
+- [ ] add fee to transaction [#83](../issues/83)
 
 ### release `0.1-local-blockchain`
 

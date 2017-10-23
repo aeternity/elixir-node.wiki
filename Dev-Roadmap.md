@@ -17,6 +17,7 @@
 - [ ] continue mining on newest block, if received
 - [ ] implement initial sync from latest block to genesis block
 - [ ] ignore own peer in handling peers [#79](../issues/79)
+- [ ] recognize invalid chain
 - [ ] implement nakamoto consensus, follow longest valid chain
 ### release `0.2-synced-blockchain`
 

@@ -4,6 +4,7 @@
 - [ ] write test-suites for basic blockchain [#57](../issues/57) [#58](../issues/58)
 - [ ] increment transaction nonce for every outgoing transaction 
 - [ ] add fee to transaction [#83](../issues/83)
+- [ ] check public key length in transaction validity [#84](../issues/84)
 
 ### release `0.1-local-blockchain`
 

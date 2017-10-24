@@ -67,4 +67,4 @@
 ***
 
 #### Version
-  The current version of the blockchain software
+  The current version of the block header

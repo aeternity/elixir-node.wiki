@@ -21,8 +21,12 @@
 - [ ] ignore own peer in handling peers [#79](../issues/79)
 - [ ] recognize invalid chain
 - [ ] implement nakamoto consensus, follow longest valid chain
+
 ### release `0.2-synced-blockchain`
 
-- [ ] define and implement persistent blocks
+- [ ] write blockchain and chainstate to disk on shutdown
+- [ ] read blockchain and chainstate from disk on startup
+- [ ] use rocksdb to read/write blocks by hash
+
 ### release `0.3-synced-persistent-blockchain`
 

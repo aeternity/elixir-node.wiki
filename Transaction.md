@@ -3,9 +3,9 @@
 
 | Description |      Type    |  Comments |
 |:------------|:-------------|:-----------|
-| from_acc   	| binary 	     | The header of this block |
-| to_acc      | binary       | List of transactions added in this block |
-| value   	  | int 	       | The header of this block |
+| from_acc   	| binary 	     | Sender public key |
+| to_acc      | binary       | Recipient public key |
+| value   	  | int 	       | Value |
 
 #### From account
   The public key of the sender of a transaction

@@ -1,5 +1,5 @@
 ### Header Structure
-  The header structure contains most the information of a single block:
+  The header structure contains most of the information about a single block:
 
 | Description      |      Type     |  Comments |
 |:------------------|:-------------|:-----------|

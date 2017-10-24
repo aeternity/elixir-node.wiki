@@ -4,7 +4,7 @@
 | Description |      Type    |  Comments |
 |:------------|:-------------|:-----------|
 | header   		| %Header{} 	 | The header of this block |
-| txs         | binary       | List of transactions added in this block |
+| txs         | List()      | List of transactions added in this block |
 
 #### Header
   Information about the block, see [[Header]]

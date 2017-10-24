@@ -18,6 +18,7 @@
 - [ ] broadcast new block to all peers [#75](../issues/75)
 - [ ] broadcast new transactions to all peers [#68](../issues/68)
 - [ ] provide `get_block_by_hash` endpoint [#76](../issues/76)
+- [ ] format addresses in json as base58 [#86](../issues/86)
 - [ ] continue mining on newest block, if received [#80](../issues/80)
 - [ ] implement initial sync from latest block to genesis block
 - [ ] ignore own peer in handling peers [#79](../issues/79)

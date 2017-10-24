@@ -4,7 +4,7 @@
 | Description |      Type    |  Comments |
 |:------------|:-------------|:-----------|
 | data      	| %TxData{} 	     | Transaction data |
-| signature   | %TxData{}       | Signed transaction with the private key of the sender |
+| signature   | binary       | Signed transaction with the private key of the sender |
 
 #### From account
   The transaction data, see [[Transaction]]

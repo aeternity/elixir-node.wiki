@@ -1,4 +1,3 @@
-### Home
 This wiki contains information about the development and decisions
 made throughout the implementation of the Elixir Blockchain.
 

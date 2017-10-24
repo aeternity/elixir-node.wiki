@@ -7,7 +7,7 @@
 | txs         | binary       | List of transactions added in this block |
 
 #### Header
-  Detailed information about the integrity of the block, see [[Header]]
+  Information about the block, see [[Header]]
 
 ***
 

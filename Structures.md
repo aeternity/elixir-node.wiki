@@ -1,11 +1,10 @@
-### Structures
+## Structures
 
-  We started the development of our blockchain with the implementation of important
-  structures, helping us step on solid ground.
+  The development started with the implementation of important structures, helping with steping on solid ground.
 
-  == Quick Links ==
+#### Quick Links
 
-  * [Header]
-  * [Block]
-  * [Transaction]
-  * [Signed-Transaction]
+  * [Header](link)
+  * [Block](link)
+  * [Transaction](link)
+  * [Signed-Transaction](link)

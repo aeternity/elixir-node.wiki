@@ -6,7 +6,7 @@
 - [ ] add fee to transaction [#83](../issues/83)
 - [ ] check public key length in transaction validity [#84](../issues/84)
 - [ ] validate difficulty target [#85](../issues/85)
-- [ ] refactor chain to be map of blocks, traverse top to bottom
+- [ ] refactor chain to be map of blocks, traverse top to bottom [#88](../issues/88)
 
 ### release `0.1-local-blockchain`
 

@@ -24,12 +24,18 @@
 - [ ] ignore own peer in handling peers [#79](../issues/79)
 - [ ] recognize invalid chain
 - [ ] implement nakamoto consensus, follow longest valid chain
+- [ ] endpoint to fetch balance from chainstate account [#89](../issues/89)
+- [ ] endpoint to get transactions from pool concerning account [#90](../issues/90)
+- [ ] add list of transactions concerning account to chainstate (block_hash, tx_hash) [#91](../issues/91)
+- [ ] endpoint to get transactions concerning account from chain [#92](../issues/92)
 
 ### release `0.2-synced-blockchain`
 
 - [ ] write blockchain and chainstate to disk on shutdown
 - [ ] read blockchain and chainstate from disk on startup
 - [ ] use rocksdb to read/write blocks by hash
+- [ ] use rocksdb to read/write chainstate by address/pubkey
+
 
 ### release `0.3-synced-persistent-blockchain`
 

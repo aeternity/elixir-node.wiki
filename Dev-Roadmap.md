@@ -21,7 +21,7 @@
 - [ ] format addresses in json as base58 [#86](../issues/86)
 - [ ] continue mining on newest block, if received [#80](../issues/80)
 - [ ] ignore own peer in handling peers [#79](../issues/79)
-- [ ] implement initial sync from latest block to genesis block
+- [ ] implement initial sync from latest block to genesis block [#97](../issues/97)
 - [ ] endpoint to fetch balance from chainstate account [#89](../issues/89)
 - [ ] endpoint to get transactions from pool concerning account [#90](../issues/90)
 - [ ] add list of transactions concerning account to chainstate (block_hash, tx_hash) [#91](../issues/91)

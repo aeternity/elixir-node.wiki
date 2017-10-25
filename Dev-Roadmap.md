@@ -1,4 +1,4 @@
-- [ ] finish chainstate checks [#10](../issues/10)
+- [ ] check chainstate in transaction validity [#10](../issues/10)
 - [ ] remove transactions from pool on adding block [#59](../issues/59)
 - [ ] mining for number of cycles to allow fast suspending [#60](../issues/60)
 - [ ] write test-suites for basic blockchain [#57](../issues/57) [#58](../issues/58)

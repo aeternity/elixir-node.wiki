@@ -33,7 +33,7 @@
 - [ ] read blockchain and chainstate from disk on startup
 - [ ] use rocksdb to read/write blocks by hash
 - [ ] use rocksdb to read/write chainstate by address/pubkey
-
+- [ ] lazy load data from rocksdb if needed
 
 ### release `0.3-synced-persistent-blockchain`
 

@@ -26,6 +26,7 @@
 - [ ] endpoint to get transactions from pool concerning account [#90](../issues/90)
 - [ ] add list of transactions concerning account to chainstate (block_hash, tx_hash) [#91](../issues/91)
 - [ ] endpoint to get transactions concerning account from chain [#92](../issues/92)
+- [ ] when being added by a new peer, try to add it as well
 
 ### release `0.2-synced-blockchain`
 

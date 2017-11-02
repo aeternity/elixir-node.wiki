@@ -1,3 +1,5 @@
+### general
+
 - [ ] check chainstate in transaction validity [#10](../issues/10)
 - [ ] remove transactions from pool on adding block [#59](../issues/59)
 - [ ] mining for number of cycles to allow fast suspending [#60](../issues/60)
@@ -8,7 +10,7 @@
 - [ ] validate difficulty target [#85](../issues/85)
 - [ ] refactor chain to be map of blocks, traverse top to bottom [#88](../issues/88)
 
-### release `0.1-local-blockchain`
+### sync
 
 - [ ] sync ping-pong example [#41](../issues/41) [#52](../issues/52)
 - [ ] manually add peers [#53](../issues/53)
@@ -28,7 +30,7 @@
 - [ ] endpoint to get transactions concerning account from chain [#92](../issues/92)
 - [ ] when being added by a new peer, try to add it as well
 
-### release `0.2-synced-blockchain`
+### persistence
 
 - [ ] write blockchain and chainstate to disk on shutdown
 - [ ] read blockchain and chainstate from disk on startup
@@ -36,5 +38,4 @@
 - [ ] use rocksdb to read/write chainstate by address/pubkey
 - [ ] lazy load data from rocksdb if needed
 
-### release `0.3-synced-persistent-blockchain`
 

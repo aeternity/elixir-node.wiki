@@ -28,7 +28,12 @@
 - [ ] endpoint to get transactions from pool concerning account [#90](../issues/90)
 - [ ] add list of transactions concerning account to chainstate (block_hash, tx_hash) [#91](../issues/91)
 - [ ] endpoint to get transactions concerning account from chain [#92](../issues/92)
-- [ ] when being added by a new peer, try to add it as well
+- [ ] when being added by a new peer, try to add it as well [#116](../issues/116)
+- [ ] after adding a peer add his peers [#111](../issues/111)
+- [ ] move dead peer removal to sync worker [#112](../issues/112)
+- [ ] sync worker state functions [#113](../issues/113)
+- [ ] refactor serialization to be in aeutil [#114](../issues/114)
+- [ ] getting random peer from peers we connect to [#115](../issues/115)
 
 ### persistence
 

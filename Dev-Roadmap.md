@@ -37,6 +37,7 @@
 - [ ] sync worker state functions [#113](../issues/113)
 - [ ] refactor serialization to be in aeutil [#114](../issues/114)
 - [ ] getting random peer from peers we connect to [#115](../issues/115)
+- [ ] implement nakamoto consensus, follow the latest valid chain
 
 ### persistence
 
@@ -49,5 +50,3 @@
 ### api
 
 - [ ] internal api functions protected by key (from env) to control node
-
-

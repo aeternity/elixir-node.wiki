@@ -10,6 +10,8 @@
 - [ ] validate difficulty target [#85](../issues/85)
 - [ ] refactor chain to be map of blocks, traverse top to bottom [#88](../issues/88)
 - [ ] add lock time to transaction [#125](../issues/125)
+- [ ] replace key worker with elixir-wallet
+- [ ] make a min transaction fee mandantory and configurable per byte
 
 ### sync
 
@@ -43,5 +45,9 @@
 - [ ] use rocksdb to read/write blocks by hash
 - [ ] use rocksdb to read/write chainstate by address/pubkey
 - [ ] lazy load data from rocksdb if needed
+
+### api
+
+- [ ] internal api functions protected by key (from env) to control node
 
 

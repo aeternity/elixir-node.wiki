@@ -1,3 +1,6 @@
+# DEPRECATED
+
+
 ### general
 
 - [ ] check chainstate in transaction validity [#10](../issues/10)
